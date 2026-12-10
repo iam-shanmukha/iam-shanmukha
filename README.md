@@ -19,7 +19,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 ## Open source
 
 <!-- CONTRIB:START -->
-<img src="https://github.com/ros-navigation.png?size=40" width="20" height="20" align="top" /> **[Navigation2](https://github.com/ros-navigation/navigation2)** · the ROS 2 Navigation Stack · ⭐ 5.2k · 6 merged
+<img src="https://github.com/ros-navigation.png?size=40" width="20" height="20" align="top" /> **[Navigation2](https://github.com/ros-navigation/navigation2)** · the ROS 2 Navigation Stack · ⭐ 5.2k · 6 merged + 1 in review
 
 - [#6791](https://github.com/ros-navigation/navigation2/pull/6791) Stop rotation shim collision simulation at hand-off for CCW rotation
 - [#6730](https://github.com/ros-navigation/navigation2/pull/6730) Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators
@@ -27,6 +27,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#6725](https://github.com/ros-navigation/navigation2/pull/6725) Reject non-positive Theta* terminal_checking_interval
 - [#6724](https://github.com/ros-navigation/navigation2/pull/6724) Allow negative laser_min_range/laser_max_range in AMCL dynamic parameters
 - [#6723](https://github.com/ros-navigation/navigation2/pull/6723) Fix RoundRobin returning the last child's SUCCESS when wrap_around is disabled
+- [#6933](https://github.com/ros-navigation/navigation2/pull/6933) Succeed undock goal when the robot is not docked *(in review)*
 
 <img src="https://github.com/arc53.png?size=40" width="20" height="20" align="top" /> **[DocsGPT](https://github.com/arc53/DocsGPT)** · open-source RAG assistant · ⭐ 18.4k · 1 merged
 
