@@ -19,15 +19,15 @@ Electrical engineer by education, open-source contributor by night. I like senso
 ## Open source
 
 <!-- CONTRIB:START -->
-<img src="https://github.com/ros-navigation.png?size=40" width="20" height="20" align="top" /> **[Navigation2](https://github.com/ros-navigation/navigation2)** · the ROS 2 Navigation Stack · ⭐ 5.2k · 6 merged + 1 in review
+<img src="https://github.com/ros-navigation.png?size=40" width="20" height="20" align="top" /> **[Navigation2](https://github.com/ros-navigation/navigation2)** · the ROS 2 Navigation Stack · ⭐ 5.2k · 7 merged
 
+- [#6933](https://github.com/ros-navigation/navigation2/pull/6933) Succeed undock goal when the robot is not docked
 - [#6791](https://github.com/ros-navigation/navigation2/pull/6791) Stop rotation shim collision simulation at hand-off for CCW rotation
 - [#6730](https://github.com/ros-navigation/navigation2/pull/6730) Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators
 - [#6729](https://github.com/ros-navigation/navigation2/pull/6729) Apply BinaryFilter default_state on startup
 - [#6725](https://github.com/ros-navigation/navigation2/pull/6725) Reject non-positive Theta* terminal_checking_interval
 - [#6724](https://github.com/ros-navigation/navigation2/pull/6724) Allow negative laser_min_range/laser_max_range in AMCL dynamic parameters
 - [#6723](https://github.com/ros-navigation/navigation2/pull/6723) Fix RoundRobin returning the last child's SUCCESS when wrap_around is disabled
-- [#6933](https://github.com/ros-navigation/navigation2/pull/6933) Succeed undock goal when the robot is not docked *(in review)*
 
 <img src="https://github.com/arc53.png?size=40" width="20" height="20" align="top" /> **[DocsGPT](https://github.com/arc53/DocsGPT)** · open-source RAG assistant · ⭐ 18.4k · 1 merged
 
@@ -47,6 +47,11 @@ Electrical engineer by education, open-source contributor by night. I like senso
 <img src="https://github.com/xonsh.png?size=40" width="20" height="20" align="top" /> **[xonsh](https://github.com/xonsh/xonsh)** · Python-powered shell · ⭐ 9.7k · 1 merged
 
 - [#4500](https://github.com/xonsh/xonsh/pull/4500) Don't crash when the current working directory is deleted
+
+<img src="https://github.com/SteveMacenski.png?size=40" width="20" height="20" align="top" /> **[slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)** · SteveMacenski/slam_toolbox · ⭐ 2.8k · 2 merged
+
+- [#926](https://github.com/SteveMacenski/slam_toolbox/pull/926) Set result code when rejecting serialize/deserialize requests
+- [#925](https://github.com/SteveMacenski/slam_toolbox/pull/925) Allow empty save_map name and reject leading '-'
 <!-- CONTRIB:END -->
 
 ## Stack
