@@ -33,7 +33,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 
 - [#2956](https://github.com/arc53/DocsGPT/pull/2956) Restore markdown cleanup before text-to-speech
 
-<img src="https://github.com/kestra-io.png?size=40" width="20" height="20" align="top" /> **[Kestra](https://github.com/kestra-io/kestra)** · orchestration platform (Hacktoberfest 2026) · ⭐ 30.5k · 3 merged
+<img src="https://github.com/kestra-io.png?size=40" width="20" height="20" align="top" /> **[Kestra](https://github.com/kestra-io/kestra)** · orchestration platform (Hacktoberfest 2026) · ⭐ 30.6k · 3 merged
 
 - [#75](https://github.com/kestra-io/plugin-flink/pull/75) Close SubmitSql HTTP client and bound connectionTimeout
 - [#71](https://github.com/kestra-io/plugin-flink/pull/71) Apply connectionTimeout to SubmitSql HTTP clients
@@ -47,6 +47,13 @@ Electrical engineer by education, open-source contributor by night. I like senso
 <img src="https://github.com/xonsh.png?size=40" width="20" height="20" align="top" /> **[xonsh](https://github.com/xonsh/xonsh)** · Python-powered shell · ⭐ 9.7k · 1 merged
 
 - [#4500](https://github.com/xonsh/xonsh/pull/4500) Don't crash when the current working directory is deleted
+
+<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Anil-matcha/open-skydive · ⭐ 4.2k · 4 merged
+
+- [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
+- [#732](https://github.com/Anil-matcha/open-skydive/pull/732) Do not report an OSError without errno as a busy port
+- [#731](https://github.com/Anil-matcha/open-skydive/pull/731) Accept folders only this user's private group can write
+- [#730](https://github.com/Anil-matcha/open-skydive/pull/730) Re-pin parakeet:v3 and canary:180m-flash to live revisions
 
 <img src="https://github.com/SteveMacenski.png?size=40" width="20" height="20" align="top" /> **[slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)** · SteveMacenski/slam_toolbox · ⭐ 2.8k · 2 merged
 
