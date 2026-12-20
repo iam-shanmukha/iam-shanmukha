@@ -1,8 +1,8 @@
 <!-- assets/bringup.svg, assets/tagline-*.svg, the contributions list and the WakaTime line are regenerated daily by .github/workflows/robot.yml;
-     assets/portrait.svg is built once from images/ with scripts/portrait.py -->
+     assets/portrait.svg is built once from the GitHub avatar with scripts/slam_portrait.ps1 -->
 <img src="assets/bringup.svg" alt="ros2 launch shanmukha bringup.launch.py" width="100%" />
 
-<img src="assets/portrait.svg" alt="LiDAR ASCII point-cloud portrait of Shanmukha Vishnu" width="280" align="left" />
+<img src="assets/portrait.svg" alt="A robot maps Shanmukha Vishnu's avatar with LiDAR SLAM" width="280" align="left" />
 
 ### Hi, I'm Shanmukha Vishnu 👋
 
