@@ -9,6 +9,7 @@ import bringup_svg  # noqa: E402
 import contrib_list  # noqa: E402
 import portrait_svg  # noqa: E402
 import generate  # noqa: E402
+import data  # noqa: E402
 from data import Group, PullRequest  # noqa: E402
 
 
@@ -62,6 +63,25 @@ class ReadmeTest(unittest.TestCase):
         out = generate.replace_block(f"a{generate.MARK_START}old{generate.MARK_END}b", "new")
         self.assertIn("new", out)
         self.assertNotIn("old", out)
+
+
+class OrderTest(unittest.TestCase):
+    def _g(self, name, dates, robotics):
+        prs = tuple(PullRequest("o/r", i, "t", "u", True, d) for i, d in enumerate(dates))
+        return Group(name, name, "u", "b", 1, prs, (), robotics)
+
+    def test_robotics_first_by_merged_count_then_rest_by_recency(self):
+        groups = [self._g("hobby_old", ["2021-01-01"], False), self._g("bot_one", ["2026-12-01"], True),
+                  self._g("hobby_new", ["2026-12-19"], False), self._g("bot_many", ["2026-01-01"] * 3, True)]
+        self.assertEqual([g.name for g in data.order_groups(groups)],
+                         ["bot_many", "bot_one", "hobby_new", "hobby_old"])
+
+    def test_is_robotics_repo(self):
+        info = lambda d, t=(): {"description": d, "topics": set(t), "stars": 0}  # noqa: E731
+        self.assertTrue(data.is_robotics_repo("a/b", info("", ["ros2"])))
+        self.assertTrue(data.is_robotics_repo("a/b", info("Official ROS Driver for DepthAI Sensors.")))
+        self.assertTrue(data.is_robotics_repo("SteveMacenski/slam_toolbox", info("")))
+        self.assertFalse(data.is_robotics_repo("xonsh/xonsh", info("Python-powered shell", ["python"])))
 
 
 if __name__ == "__main__":
