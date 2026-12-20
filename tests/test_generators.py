@@ -1,3 +1,4 @@
+import json
 import sys
 import unittest
 import xml.dom.minidom
@@ -9,6 +10,7 @@ import bringup_svg  # noqa: E402
 import contrib_list  # noqa: E402
 import portrait_svg  # noqa: E402
 import generate  # noqa: E402
+import site_data  # noqa: E402
 import tagline_svg  # noqa: E402
 import wakatime  # noqa: E402
 import data  # noqa: E402
@@ -111,6 +113,23 @@ class WakaTimeTest(unittest.TestCase):
         block = wakatime.render_block(s, "https://wakatime.com/@x")
         self.assertIn("assets/wakatime-dark.svg", block)
         self.assertIn('alt="37 hrs 19 mins of coding', block)
+
+
+class SiteDataTest(unittest.TestCase):
+    def test_groups_and_wakatime_round_trip_as_json(self):
+        g = Group("Nav2", "nav2", "https://github.com/ros-navigation/navigation2", "b", 5200,
+                  (PullRequest("ros-navigation/navigation2", 6933, "fix: undock <&>", "u", True, "d"),), (), True)
+        days = [{"range": {"date": "2026-12-14"}, "grand_total": {"total_seconds": 3600.4}}]
+        site = json.loads(site_data.dumps(site_data.build([g], wakatime.summarize(days, 7200))))
+        self.assertEqual(site["groups"][0]["icon"], "ros-navigation")
+        self.assertEqual(site["groups"][0]["prs"], [["ros-navigation/navigation2", 6933, "Undock <&>"]])
+        self.assertTrue(site["groups"][0]["robotics"])
+        self.assertEqual(site["wakatime"], {"total": 3600, "average": 3600, "lifetime": 7200,
+                                            "days": [["2026-12-14", 3600]]})
+
+    def test_wakatime_outage_keeps_previous_numbers(self):
+        site = site_data.build([_group("A", 1)], None, {"wakatime": {"total": 1}})
+        self.assertEqual(site["wakatime"], {"total": 1})
 
 
 class TaglineTest(unittest.TestCase):
