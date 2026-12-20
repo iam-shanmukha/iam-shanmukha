@@ -29,6 +29,20 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#6724](https://github.com/ros-navigation/navigation2/pull/6724) Allow negative laser_min_range/laser_max_range in AMCL dynamic parameters
 - [#6723](https://github.com/ros-navigation/navigation2/pull/6723) Fix RoundRobin returning the last child's SUCCESS when wrap_around is disabled
 
+<img src="https://github.com/SteveMacenski.png?size=40" width="20" height="20" align="top" /> **[slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)** · lifelong 2D SLAM for ROS 2 · ⭐ 2.8k · 2 merged
+
+- [#926](https://github.com/SteveMacenski/slam_toolbox/pull/926) Set result code when rejecting serialize/deserialize requests
+- [#925](https://github.com/SteveMacenski/slam_toolbox/pull/925) Allow empty save_map name and reject leading '-'
+
+<img src="https://github.com/nightrome.png?size=40" width="20" height="20" align="top" /> **[Spindle](https://github.com/nightrome/spindle-lidar)** · lidar compression codec for autonomous driving · ⭐ 26 · 1 merged
+
+- [#1](https://github.com/nightrome/spindle-lidar/pull/1) Fix crash of spindle fit on lidars that store a time per point
+
+<img src="https://github.com/ros.png?size=40" width="20" height="20" align="top" /> **[ROS drivers & packaging](https://github.com/ros)** · OAK camera driver & rosdep keys · ⭐ 1.1k · 2 merged
+
+- [#667](https://github.com/luxonis/depthai-ros/pull/667) Fix IP auto-discovery on Noetic
+- [#41063](https://github.com/ros/rosdistro/pull/41063) Add json-stream rosdep key
+
 <img src="https://github.com/arc53.png?size=40" width="20" height="20" align="top" /> **[DocsGPT](https://github.com/arc53/DocsGPT)** · open-source RAG assistant · ⭐ 18.4k · 1 merged
 
 - [#2956](https://github.com/arc53/DocsGPT/pull/2956) Restore markdown cleanup before text-to-speech
@@ -39,26 +53,16 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#71](https://github.com/kestra-io/plugin-flink/pull/71) Apply connectionTimeout to SubmitSql HTTP clients
 - [#202](https://github.com/kestra-io/plugin-airbyte/pull/202) Render url in CheckStatus before polling
 
-<img src="https://github.com/ros.png?size=40" width="20" height="20" align="top" /> **[ROS ecosystem](https://github.com/ros)** · drivers & rosdep · ⭐ 1.1k · 2 merged
-
-- [#667](https://github.com/luxonis/depthai-ros/pull/667) Fix IP auto-discovery on Noetic
-- [#41063](https://github.com/ros/rosdistro/pull/41063) Add json-stream rosdep key
-
 <img src="https://github.com/xonsh.png?size=40" width="20" height="20" align="top" /> **[xonsh](https://github.com/xonsh/xonsh)** · Python-powered shell · ⭐ 9.7k · 1 merged
 
 - [#4500](https://github.com/xonsh/xonsh/pull/4500) Don't crash when the current working directory is deleted
 
-<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Anil-matcha/open-skydive · ⭐ 4.2k · 4 merged
+<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Anil-matcha/open-skydive · ⭐ 4.3k · 4 merged
 
 - [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
 - [#732](https://github.com/Anil-matcha/open-skydive/pull/732) Do not report an OSError without errno as a busy port
 - [#731](https://github.com/Anil-matcha/open-skydive/pull/731) Accept folders only this user's private group can write
 - [#730](https://github.com/Anil-matcha/open-skydive/pull/730) Re-pin parakeet:v3 and canary:180m-flash to live revisions
-
-<img src="https://github.com/SteveMacenski.png?size=40" width="20" height="20" align="top" /> **[slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)** · SteveMacenski/slam_toolbox · ⭐ 2.8k · 2 merged
-
-- [#926](https://github.com/SteveMacenski/slam_toolbox/pull/926) Set result code when rejecting serialize/deserialize requests
-- [#925](https://github.com/SteveMacenski/slam_toolbox/pull/925) Allow empty save_map name and reject leading '-'
 <!-- CONTRIB:END -->
 
 ## Stack
