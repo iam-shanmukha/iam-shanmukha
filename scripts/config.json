@@ -2,6 +2,13 @@
   "login": "iam-shanmukha",
   "auto_include_min_stars": 1000,
   "max_bringup_prs": 7,
+  "robotics": [
+    "ros-navigation/*",
+    "ros/*",
+    "luxonis/*",
+    "SteveMacenski/*",
+    "nightrome/*"
+  ],
   "groups": [
     {
       "label": "navigation2",
@@ -12,6 +19,37 @@
       "blurb": "the ROS 2 Navigation Stack",
       "name": "Navigation2",
       "url": "https://github.com/ros-navigation/navigation2"
+    },
+    {
+      "label": "slam_toolbox",
+      "match": [
+        "SteveMacenski/slam_toolbox"
+      ],
+      "star_repo": "SteveMacenski/slam_toolbox",
+      "blurb": "lifelong 2D SLAM for ROS 2",
+      "name": "slam_toolbox",
+      "url": "https://github.com/SteveMacenski/slam_toolbox"
+    },
+    {
+      "label": "spindle_lidar",
+      "match": [
+        "nightrome/spindle-lidar"
+      ],
+      "star_repo": "nightrome/spindle-lidar",
+      "blurb": "lidar compression codec for autonomous driving",
+      "name": "Spindle",
+      "url": "https://github.com/nightrome/spindle-lidar"
+    },
+    {
+      "label": "ros_ecosystem",
+      "match": [
+        "luxonis/depthai-ros",
+        "ros/rosdistro"
+      ],
+      "star_repo": "ros/rosdistro",
+      "blurb": "OAK camera driver & rosdep keys",
+      "name": "ROS drivers & packaging",
+      "url": "https://github.com/ros"
     },
     {
       "label": "docsgpt",
@@ -32,17 +70,6 @@
       "blurb": "orchestration platform (Hacktoberfest 2026)",
       "name": "Kestra",
       "url": "https://github.com/kestra-io/kestra"
-    },
-    {
-      "label": "ros_ecosystem",
-      "match": [
-        "luxonis/depthai-ros",
-        "ros/rosdistro"
-      ],
-      "star_repo": "ros/rosdistro",
-      "blurb": "drivers & rosdep",
-      "name": "ROS ecosystem",
-      "url": "https://github.com/ros"
     },
     {
       "label": "xonsh",
