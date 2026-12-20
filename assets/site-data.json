@@ -6,7 +6,7 @@
    "url": "https://github.com/ros-navigation/navigation2",
    "icon": "ros-navigation",
    "blurb": "the ROS 2 Navigation Stack",
-   "stars": 5234,
+   "stars": 5236,
    "robotics": true,
    "prs": [
     [
@@ -106,7 +106,7 @@
    "url": "https://github.com/Anil-matcha/open-skydive",
    "icon": "Anil-matcha",
    "blurb": "Open-source voice-and-screen agent",
-   "stars": 4301,
+   "stars": 4316,
    "robotics": false,
    "prs": [
     [
@@ -136,7 +136,7 @@
    "url": "https://github.com/kestra-io/kestra",
    "icon": "kestra-io",
    "blurb": "orchestration platform (Hacktoberfest 2026)",
-   "stars": 30554,
+   "stars": 30553,
    "robotics": false,
    "prs": [
     [
@@ -161,7 +161,7 @@
    "url": "https://github.com/arc53/DocsGPT",
    "icon": "arc53",
    "blurb": "open-source RAG assistant",
-   "stars": 18421,
+   "stars": 18422,
    "robotics": false,
    "prs": [
     [
