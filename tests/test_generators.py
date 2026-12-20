@@ -9,6 +9,8 @@ import bringup_svg  # noqa: E402
 import contrib_list  # noqa: E402
 import portrait_svg  # noqa: E402
 import generate  # noqa: E402
+import tagline_svg  # noqa: E402
+import wakatime  # noqa: E402
 import data  # noqa: E402
 from data import Group, PullRequest  # noqa: E402
 
@@ -82,6 +84,32 @@ class OrderTest(unittest.TestCase):
         self.assertTrue(data.is_robotics_repo("a/b", info("Official ROS Driver for DepthAI Sensors.")))
         self.assertTrue(data.is_robotics_repo("SteveMacenski/slam_toolbox", info("")))
         self.assertFalse(data.is_robotics_repo("xonsh/xonsh", info("Python-powered shell", ["python"])))
+
+
+class WakaTimeTest(unittest.TestCase):
+    def test_human_matches_wakatime_format(self):
+        self.assertEqual(wakatime.human(134364), "37 hrs 19 mins")
+        self.assertEqual(wakatime.human(3660), "1 hr 1 min")
+        self.assertEqual(wakatime.human(2700), "45 mins")
+        self.assertEqual(wakatime.human(6993079), "1,942 hrs 31 mins")
+
+    def test_average_skips_idle_days(self):
+        days = [{"grand_total": {"total_seconds": s}} for s in (3600, 7200, 0)]
+        s = wakatime.summarize(days, 10)
+        self.assertEqual((s["week"], s["active_days"], s["daily_average"]), (10800, 2, 5400))
+
+
+class TaglineTest(unittest.TestCase):
+    def test_both_themes_render_valid_svg_with_count(self):
+        for theme in tagline_svg.THEMES:
+            svg = tagline_svg.render(theme, 21)
+            xml.dom.minidom.parseString(svg)
+            self.assertIn("21 upstream PRs merged", svg)
+            self.assertNotIn("{{", svg)
+
+    def test_named_block_replacement(self):
+        out = generate.replace_block("a<!-- WAKATIME:START -->x<!-- WAKATIME:END -->b", "y", "WAKATIME")
+        self.assertEqual(out, "a<!-- WAKATIME:START -->\ny\n<!-- WAKATIME:END -->b")
 
 
 if __name__ == "__main__":
