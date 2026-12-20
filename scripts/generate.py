@@ -11,6 +11,7 @@ import bringup_svg
 import contrib_list
 import data
 import gh_api
+import site_data
 import tagline_svg
 import wakatime
 
@@ -40,6 +41,7 @@ def main():
     readme = ROOT / "README.md"
     text = replace_block(readme.read_text(encoding="utf-8"), contrib_list.render_block(groups))
     waka = config.get("wakatime")
+    stats = None
     if waka:
         try:  # a WakaTime outage keeps yesterday's numbers instead of failing the whole refresh
             stats = wakatime.fetch(waka)
@@ -47,8 +49,16 @@ def main():
                 (assets / f"wakatime-{theme}.svg").write_text(wakatime.render_svg(stats, theme), encoding="utf-8")
             text = replace_block(text, wakatime.render_block(stats, waka["profile_url"]), "WAKATIME")
         except Exception as exc:  # noqa: BLE001
+            stats = None
             print(f"wakatime skipped: {exc}", file=sys.stderr)
     readme.write_text(text, encoding="utf-8")
+
+    site_file = assets / "site-data.json"  # read by iam-shanmukha.github.io
+    try:
+        previous = json.loads(site_file.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previous = None
+    site_file.write_text(site_data.dumps(site_data.build(groups, stats, previous)), encoding="utf-8")
     print(f"groups={len(groups)} merged={merged_total}")
 
 
