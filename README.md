@@ -1,4 +1,4 @@
-<!-- assets/bringup.svg and the contributions list are regenerated daily by .github/workflows/robot.yml;
+<!-- assets/bringup.svg, assets/tagline-*.svg, the contributions list and the WakaTime line are regenerated daily by .github/workflows/robot.yml;
      assets/portrait.svg is built once from images/ with scripts/portrait.py -->
 <img src="assets/bringup.svg" alt="ros2 launch shanmukha bringup.launch.py" width="100%" />
 
@@ -6,11 +6,13 @@
 
 ### Hi, I'm Shanmukha Vishnu 👋
 
-**Robotics Engineer** · ROS 2 · Nav2 · autonomous vehicles
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg"><img src="assets/tagline-light.svg" alt="Robotics Engineer · ROS 2 · Nav2 · autonomous vehicles" /></picture>
 
 Electrical engineer by education, open-source contributor by night. I like sensors, embedded hardware and robots that find their own way, and I spend my evenings fixing bugs upstream in the stacks I use every day.
 
-[![wakatime](https://wakatime.com/badge/user/d99e99d2-68be-42e0-bc5a-ac2324d7cd15.svg)](https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15)
+<!-- WAKATIME:START -->
+⏱️ **37 hrs 19 mins** of coding in the last 7 days · 6 hrs 13 mins a day · **1,942 hrs 31 mins** lifetime · [WakaTime](https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15)
+<!-- WAKATIME:END -->
 
 [LinkedIn](https://www.linkedin.com/in/shanmukhavishnu/) · [Twitter](https://twitter.com/iam_shanmukha) · [Instagram](https://www.instagram.com/shanmukhavishnu/) · [Reddit](https://www.reddit.com/user/iam_shanmukha)
 
