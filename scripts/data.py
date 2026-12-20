@@ -76,4 +76,13 @@ def build_groups(config):
             groups.append(Group(name, name.lower().replace("-", "_"), f"https://github.com/{repo}", repo, stars,
                                 tuple(p for p in merged if p.repo == repo),
                                 tuple(p for p in opened if p.repo == repo)))
-    return groups
+    return order_groups(groups, config.get("robotics", []))
+
+
+def order_groups(groups, robotics):
+    """Robotics groups first, in config order; then the rest, most recent merge first."""
+    def is_robotics(g):
+        return any(_matches(p.repo, robotics) for p in g.merged)
+    rest = [g for g in groups if not is_robotics(g)]
+    rest.sort(key=lambda g: max(p.date for p in g.merged), reverse=True)
+    return [g for g in groups if is_robotics(g)] + rest
