@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="24" viewBox="0 0 470 24" role="img" aria-label="Robotics Engineer · ROS 2 · Nav2 · autonomous vehicles">
+<!-- cycle 42.4s: rest 8s | scan pass 6s | hold 1.2s | rebuild pass 6s | rest 8s | scan 6s | hold 1.2s | rebuild 6s -->
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:16px;white-space:pre}
+.s{fill:#1f2328}
+.c{fill:url(#dots)}
+.g{fill:#1a7f37;opacity:.28;filter:url(#glow)}
+.b{font-weight:600}
+</style>
+<defs>
+  <filter id="glow" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  <pattern id="dots" width="1.8" height="1.8" patternUnits="userSpaceOnUse">
+    <circle cx="0.9" cy="0.9" r="0.72" fill="#1a7f37"/>
+    <animateTransform attributeName="patternTransform" type="translate" dur="0.3s" repeatCount="indefinite"
+      values="0 0;0.5 -0.3;-0.4 0.4;0.3 0.2;0 0" calcMode="discrete"/>
+  </pattern>
+  <clipPath id="left"><rect x="-700" y="-10" width="700" height="44">
+    <animateTransform attributeName="transform" type="translate" dur="42.4s" repeatCount="indefinite" calcMode="spline"
+      keyTimes="0;0.1887;0.3302;0.3585;0.5;0.6887;0.8302;0.8585;1" values="-20;-20;490;490;-20;-20;490;490;-20"
+      keySplines=".3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1"/>
+  </rect></clipPath>
+  <clipPath id="right"><rect x="0" y="-10" width="700" height="44">
+    <animateTransform attributeName="transform" type="translate" dur="42.4s" repeatCount="indefinite" calcMode="spline"
+      keyTimes="0;0.1887;0.3302;0.3585;0.5;0.6887;0.8302;0.8585;1" values="-20;-20;490;490;-20;-20;490;490;-20"
+      keySplines=".3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1"/>
+  </rect></clipPath>
+</defs>
+
+<!-- plain text: identical to the markdown around it -->
+<g clip-path="url(#right)">
+  <text class="s" x="0" y="17"><tspan class="b">Robotics Engineer</tspan> · ROS 2 · Nav2 · autonomous vehicles
+    <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3443;0.8443" values="1;0;1"/></text>
+  <text class="s" x="0" y="17" opacity="0"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS
+    <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3443;0.8443" values="0;1;0"/></text>
+</g>
+
+<!-- scanned region: the same words as a LiDAR point cloud, plus the robot's path -->
+<g clip-path="url(#left)">
+  <line x1="0" y1="22.5" x2="470" y2="22.5" stroke="#1a7f37" stroke-width="1" stroke-dasharray="1.2 3.2" opacity=".55"/>
+  <g>
+    <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" keyTimes="0;0.3302;0.3585;0.8302;0.8585;1" values="1;1;0;0;1;1"/>
+    <text class="g" x="0" y="17"><tspan class="b">Robotics Engineer</tspan> · ROS 2 · Nav2 · autonomous vehicles</text>
+    <text class="c" x="0" y="17"><tspan class="b">Robotics Engineer</tspan> · ROS 2 · Nav2 · autonomous vehicles</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" keyTimes="0;0.3302;0.3585;0.8302;0.8585;1" values="0;0;1;1;0;0"/>
+    <text class="g" x="0" y="17"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS</text>
+    <text class="c" x="0" y="17"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS</text>
+  </g>
+</g>
+
+<!-- the robot -->
+<g>
+  <animateTransform attributeName="transform" type="translate" dur="42.4s" repeatCount="indefinite" calcMode="spline"
+    keyTimes="0;0.1887;0.3302;0.3585;0.5;0.6887;0.8302;0.8585;1" values="-20 12;-20 12;490 12;490 12;-20 12;-20 12;490 12;490 12;-20 12"
+    keySplines=".3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1;.3 0 .7 1"/>
+  <g>
+    <animateTransform attributeName="transform" type="scale" dur="42.4s" repeatCount="indefinite" calcMode="discrete"
+      keyTimes="0;0.3443;0.5;0.8443" values="1 1;-1 1;1 1;-1 1"/>
+    <!-- LiDAR: range ring, faint 360° rays, one bright sweeping beam -->
+    <circle r="26" fill="#1a7f37" opacity=".06"/>
+    <circle r="26" fill="none" stroke="#1a7f37" stroke-width=".5" stroke-dasharray="1 2" opacity=".5"/>
+    <g stroke="#1a7f37" stroke-width=".5" opacity=".35">
+      <line x2="26"/><line x2="26" transform="rotate(30)"/><line x2="26" transform="rotate(60)"/>
+      <line x2="26" transform="rotate(90)"/><line x2="26" transform="rotate(120)"/><line x2="26" transform="rotate(150)"/>
+      <line x2="26" transform="rotate(180)"/><line x2="26" transform="rotate(210)"/><line x2="26" transform="rotate(240)"/>
+      <line x2="26" transform="rotate(270)"/><line x2="26" transform="rotate(300)"/><line x2="26" transform="rotate(330)"/>
+    </g>
+    <g>
+      <path d="M0 0 L26 -4 A26 26 0 0 1 26 4 Z" fill="#1a7f37" opacity=".35"/>
+      <line x2="26" stroke="#1a7f37" stroke-width="1.2"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.4s" repeatCount="indefinite"/>
+    </g>
+    <!-- body (top-down, facing +x) -->
+    <rect x="-6" y="-8" width="8" height="2.6" rx="1.2" fill="#818b98"/>
+    <rect x="-6" y="5.4" width="8" height="2.6" rx="1.2" fill="#818b98"/>
+    <rect x="-7.5" y="-6" width="15" height="12" rx="3.5" fill="#24292f"/>
+    <rect x="5.5" y="-4" width="2" height="8" rx="1" fill="#1a7f37"/>
+    <circle r="2.8" fill="#1a7f37"/><circle r="1.1" fill="#24292f"/>
+  </g>
+</g>
+</svg>
