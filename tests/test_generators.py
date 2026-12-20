@@ -98,6 +98,20 @@ class WakaTimeTest(unittest.TestCase):
         s = wakatime.summarize(days, 10)
         self.assertEqual((s["week"], s["active_days"], s["daily_average"]), (10800, 2, 5400))
 
+    def test_card_has_a_bar_per_day_in_both_themes(self):
+        days = [{"range": {"date": f"2026-12-{14 + i}"}, "grand_total": {"total_seconds": s}}
+                for i, s in enumerate((33592, 23403, 25448, 17721, 18583, 15614, 0))]
+        s = wakatime.summarize(days, 6993079)
+        self.assertEqual(wakatime.short(s["week"]), "37h 19m")
+        for theme in wakatime.THEMES:
+            svg = wakatime.render_svg(s, theme)
+            xml.dom.minidom.parseString(svg)
+            self.assertEqual(svg.count('attributeName="height"'), 7)
+            self.assertIn("1,942h", svg)
+        block = wakatime.render_block(s, "https://wakatime.com/@x")
+        self.assertIn("assets/wakatime-dark.svg", block)
+        self.assertIn('alt="37 hrs 19 mins of coding', block)
+
 
 class TaglineTest(unittest.TestCase):
     def test_both_themes_render_valid_svg_with_count(self):
