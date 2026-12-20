@@ -43,9 +43,12 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#667](https://github.com/luxonis/depthai-ros/pull/667) Fix IP auto-discovery on Noetic
 - [#41063](https://github.com/ros/rosdistro/pull/41063) Add json-stream rosdep key
 
-<img src="https://github.com/arc53.png?size=40" width="20" height="20" align="top" /> **[DocsGPT](https://github.com/arc53/DocsGPT)** · open-source RAG assistant · ⭐ 18.4k · 1 merged
+<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Anil-matcha/open-skydive · ⭐ 4.3k · 4 merged
 
-- [#2956](https://github.com/arc53/DocsGPT/pull/2956) Restore markdown cleanup before text-to-speech
+- [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
+- [#732](https://github.com/Anil-matcha/open-skydive/pull/732) Do not report an OSError without errno as a busy port
+- [#731](https://github.com/Anil-matcha/open-skydive/pull/731) Accept folders only this user's private group can write
+- [#730](https://github.com/Anil-matcha/open-skydive/pull/730) Re-pin parakeet:v3 and canary:180m-flash to live revisions
 
 <img src="https://github.com/kestra-io.png?size=40" width="20" height="20" align="top" /> **[Kestra](https://github.com/kestra-io/kestra)** · orchestration platform (Hacktoberfest 2026) · ⭐ 30.6k · 3 merged
 
@@ -53,16 +56,13 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#71](https://github.com/kestra-io/plugin-flink/pull/71) Apply connectionTimeout to SubmitSql HTTP clients
 - [#202](https://github.com/kestra-io/plugin-airbyte/pull/202) Render url in CheckStatus before polling
 
+<img src="https://github.com/arc53.png?size=40" width="20" height="20" align="top" /> **[DocsGPT](https://github.com/arc53/DocsGPT)** · open-source RAG assistant · ⭐ 18.4k · 1 merged
+
+- [#2956](https://github.com/arc53/DocsGPT/pull/2956) Restore markdown cleanup before text-to-speech
+
 <img src="https://github.com/xonsh.png?size=40" width="20" height="20" align="top" /> **[xonsh](https://github.com/xonsh/xonsh)** · Python-powered shell · ⭐ 9.7k · 1 merged
 
 - [#4500](https://github.com/xonsh/xonsh/pull/4500) Don't crash when the current working directory is deleted
-
-<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Anil-matcha/open-skydive · ⭐ 4.3k · 4 merged
-
-- [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
-- [#732](https://github.com/Anil-matcha/open-skydive/pull/732) Do not report an OSError without errno as a busy port
-- [#731](https://github.com/Anil-matcha/open-skydive/pull/731) Accept folders only this user's private group can write
-- [#730](https://github.com/Anil-matcha/open-skydive/pull/730) Re-pin parakeet:v3 and canary:180m-flash to live revisions
 <!-- CONTRIB:END -->
 
 ## Stack
