@@ -5,14 +5,67 @@ on:
     - cron: "0 * * * *"
     # Run workflow manually (without waiting for the cron to be called), through the Github Actions Workflow page directly
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   update-readme-with-goodreads-books:
     name: Update this repo's README with what you're currently reading
     runs-on: ubuntu-latest
+    env:
+      # Your goodreads user id (go to "My Books" on goodreads to see it in the URL)
+      GOODREADS_USER_ID: "97909133"
+      SHELF: "currently-reading"
+      MAX_BOOKS: "10"
     steps:
-      - uses: actions/checkout@v2
-      - uses: zwacky/goodreads-profile-workflow@main
-        with:
-          # Replace this with your goodreads user id (go to "My Books" on goodreads to see it in the URL)
-          goodreads_user_id: "97909133"
-          shelf: "currently-reading"
+      - uses: actions/checkout@v4
+
+      # Goodreads retired its shelf RSS feeds (/review/list_rss/...) in October 2026, so
+      # zwacky/goodreads-profile-workflow now gets a 404 page and silently writes nothing.
+      # Read the public shelf widget instead, which Goodreads still serves without sign-in.
+      - name: Update README from the Goodreads shelf widget
+        run: |
+          python3 - <<'PY'
+          import html, os, re, sys, urllib.request
+
+          user, shelf, limit = os.environ["GOODREADS_USER_ID"], os.environ["SHELF"], os.environ["MAX_BOOKS"]
+          # Goodreads caches a widget's books by widget_id, so use a fresh id on every run.
+          wid = "gh" + os.environ.get("GITHUB_RUN_ID", "local")
+          url = (f"https://www.goodreads.com/review/custom_widget/{user}"
+                 f"?shelf={shelf}&num_books={limit}&sort=date_added&order=d&widget_id={wid}")
+          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (goodreads-readme-workflow)"})
+          body = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
+
+          m = re.search(r"var widget_code = '(.*?)'\s*\n\s*var widget_div", body, re.S)
+          if not m:
+              sys.exit(f"Unexpected response from Goodreads widget:\n{body[:500]}")
+          code = m.group(1).replace('\\"', '"').replace("\\/", "/").replace("\\n", "\n").replace("\\'", "'")
+
+          titles = re.findall(r'class="gr_custom_title_[^"]*">\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', code, re.S)
+          authors = re.findall(r'class="gr_custom_author_[^"]*">\s*by\s*<a[^>]*>(.*?)</a>', code, re.S)
+          books = []
+          for (link, title), author in zip(titles, authors):
+              link = html.unescape(link).split("?")[0]
+              books.append(f"- [{html.unescape(title).strip()}]({link}) by {html.unescape(author).strip()}")
+          print("\n".join(books) or "(shelf is empty)")
+
+          start, end = "<!-- GOODREADS-LIST:START -->", "<!-- GOODREADS-LIST:END -->"
+          readme = open("README.md", encoding="utf-8").read()
+          if start not in readme or end not in readme:
+              sys.exit("README.md is missing the GOODREADS-LIST comment tags")
+          head, rest = readme.split(start, 1)
+          tail = rest.split(end, 1)[1]
+          new = head + start + "\n" + "\n".join(books) + ("\n" if books else "") + end + tail
+          if new != readme:
+              open("README.md", "w", encoding="utf-8").write(new)
+          PY
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "goodreads-books-bot"
+          git config user.email "goodreads-books-bot@example.com"
+          git commit -am "Synced and updated with user's goodreads book lists"
+          git pull --rebase origin main
+          git push
