@@ -2,13 +2,6 @@
   "login": "iam-shanmukha",
   "auto_include_min_stars": 1000,
   "max_bringup_prs": 7,
-  "robotics": [
-    "ros-navigation/*",
-    "ros/*",
-    "luxonis/*",
-    "SteveMacenski/*",
-    "nightrome/*"
-  ],
   "groups": [
     {
       "label": "navigation2",
