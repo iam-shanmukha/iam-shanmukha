@@ -178,9 +178,17 @@ public static class SlamPortrait {
             path, C, K(T0), K(T0 + TOUT), K(TCLOSE));
         o.Append("<circle r=\"34\" fill=\"#3fb950\" opacity=\".05\"/><circle r=\"34\" fill=\"none\" stroke=\"#3fb950\" stroke-opacity=\".35\" stroke-width=\".6\" stroke-dasharray=\"1.5 2.5\"/>");
         o.Append("<g><path d=\"M0 0L34 -5A34 34 0 0 1 34 5Z\" fill=\"#3fb950\" opacity=\".3\"/><line x2=\"34\" stroke=\"#3fb950\" stroke-width=\"1\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"0.9s\" repeatCount=\"indefinite\"/></g>");
-        o.Append("<circle r=\"7.5\" fill=\"#d1d9e0\"/><circle r=\"7.5\" fill=\"none\" stroke=\"#0d1117\" stroke-opacity=\".5\"/>");
-        o.Append("<rect x=\"-3.5\" y=\"-8.6\" width=\"7\" height=\"2.2\" rx=\"1\" fill=\"#656c76\"/><rect x=\"-3.5\" y=\"6.4\" width=\"7\" height=\"2.2\" rx=\"1\" fill=\"#656c76\"/>");
-        o.Append("<path d=\"M4 -3.2L7 0L4 3.2Z\" fill=\"#3fb950\"/><circle r=\"2.6\" fill=\"#3fb950\"/><circle r=\"1\" fill=\"#0d1117\"/>");
+        // 4-wheel autonomous truck, top-down, facing +x, LiDAR on the cab roof at the origin
+        o.Append("<g transform=\"scale(1.15)\" stroke-linejoin=\"round\">");
+        o.Append("<g fill=\"#656c76\"><rect x=\"-15.5\" y=\"-7.4\" width=\"4.6\" height=\"2.4\" rx=\".8\"/><rect x=\"-15.5\" y=\"5\" width=\"4.6\" height=\"2.4\" rx=\".8\"/>");
+        o.Append("<rect x=\"-0.5\" y=\"-7.4\" width=\"4.6\" height=\"2.4\" rx=\".8\"/><rect x=\"-0.5\" y=\"5\" width=\"4.6\" height=\"2.4\" rx=\".8\"/></g>");
+        o.Append("<rect x=\"-18\" y=\"-5.6\" width=\"12.6\" height=\"11.2\" rx=\"1.2\" fill=\"#d1d9e0\" stroke=\"#0d1117\" stroke-opacity=\".5\" stroke-width=\".6\"/>");
+        o.Append("<path d=\"M-15.5 -4v8M-12.5 -4v8M-9.5 -4v8\" stroke=\"#656c76\" stroke-width=\".6\"/>");
+        o.Append("<rect x=\"-6.5\" y=\"-2.6\" width=\"3\" height=\"5.2\" fill=\"#656c76\"/><rect x=\"4.2\" y=\"-7.2\" width=\"1.3\" height=\"1.9\" rx=\".4\" fill=\"#d1d9e0\"/><rect x=\"4.2\" y=\"5.3\" width=\"1.3\" height=\"1.9\" rx=\".4\" fill=\"#d1d9e0\"/>");
+        o.Append("<rect x=\"-4.6\" y=\"-5.4\" width=\"10\" height=\"10.8\" rx=\"2.4\" fill=\"#d1d9e0\" stroke=\"#0d1117\" stroke-opacity=\".5\" stroke-width=\".6\"/>");
+        o.Append("<rect x=\"2.6\" y=\"-4.1\" width=\"1.7\" height=\"8.2\" rx=\".7\" fill=\"#656c76\"/>");
+        o.Append("<rect x=\"4.7\" y=\"-4.8\" width=\".9\" height=\"1.8\" rx=\".3\" fill=\"#e3b341\"/><rect x=\"4.7\" y=\"3\" width=\".9\" height=\"1.8\" rx=\".3\" fill=\"#e3b341\"/>");
+        o.Append("<circle r=\"2.3\" fill=\"#3fb950\"/><circle r=\".9\" fill=\"#0d1117\"/></g>");
         o.Append("</g>\n");
 
         // loop-closure flash: the moment the drifted map snaps back

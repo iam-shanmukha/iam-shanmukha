@@ -42,7 +42,10 @@ def main():
     waka = config.get("wakatime")
     if waka:
         try:  # a WakaTime outage keeps yesterday's numbers instead of failing the whole refresh
-            text = replace_block(text, wakatime.render_line(wakatime.fetch(waka), waka["profile_url"]), "WAKATIME")
+            stats = wakatime.fetch(waka)
+            for theme in wakatime.THEMES:
+                (assets / f"wakatime-{theme}.svg").write_text(wakatime.render_svg(stats, theme), encoding="utf-8")
+            text = replace_block(text, wakatime.render_block(stats, waka["profile_url"]), "WAKATIME")
         except Exception as exc:  # noqa: BLE001
             print(f"wakatime skipped: {exc}", file=sys.stderr)
     readme.write_text(text, encoding="utf-8")
