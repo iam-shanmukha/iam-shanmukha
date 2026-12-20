@@ -1,33 +1,225 @@
-{"updated":"2026-12-20",
-"groups":[
-{"name":"Navigation2","url":"https://github.com/ros-navigation/navigation2","icon":"ros-navigation","blurb":"the ROS 2 Navigation Stack","stars":5200,"robotics":true,"prs":[
-["ros-navigation/navigation2",6933,"Succeed undock goal when the robot is not docked"],
-["ros-navigation/navigation2",6791,"Stop rotation shim collision simulation at hand-off for CCW rotation"],
-["ros-navigation/navigation2",6730,"Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators"],
-["ros-navigation/navigation2",6729,"Apply BinaryFilter default_state on startup"],
-["ros-navigation/navigation2",6725,"Reject non-positive Theta* terminal_checking_interval"],
-["ros-navigation/navigation2",6724,"Allow negative laser_min_range/laser_max_range in AMCL dynamic parameters"],
-["ros-navigation/navigation2",6723,"Fix RoundRobin returning the last child's SUCCESS when wrap_around is disabled"]]},
-{"name":"slam_toolbox","url":"https://github.com/SteveMacenski/slam_toolbox","icon":"SteveMacenski","blurb":"lifelong 2D SLAM for ROS 2","stars":2800,"robotics":true,"prs":[
-["SteveMacenski/slam_toolbox",926,"Set result code when rejecting serialize/deserialize requests"],
-["SteveMacenski/slam_toolbox",925,"Allow empty save_map name and reject leading '-'"]]},
-{"name":"ROS drivers & packaging","url":"https://github.com/ros","icon":"ros","blurb":"OAK camera driver & rosdep keys","stars":1100,"robotics":true,"prs":[
-["luxonis/depthai-ros",667,"Fix IP auto-discovery on Noetic"],
-["ros/rosdistro",41063,"Add json-stream rosdep key"]]},
-{"name":"Spindle","url":"https://github.com/nightrome/spindle-lidar","icon":"nightrome","blurb":"lidar compression codec for autonomous driving","stars":26,"robotics":true,"prs":[
-["nightrome/spindle-lidar",1,"Fix crash of spindle fit on lidars that store a time per point"]]},
-{"name":"open-skydive","url":"https://github.com/Anil-matcha/open-skydive","icon":"Anil-matcha","blurb":"open-source voice-and-screen agent","stars":4300,"robotics":false,"prs":[
-["Anil-matcha/open-skydive",733,"Build the AppImage on ubuntu-24.04, not ubuntu-latest"],
-["Anil-matcha/open-skydive",732,"Do not report an OSError without errno as a busy port"],
-["Anil-matcha/open-skydive",731,"Accept folders only this user's private group can write"],
-["Anil-matcha/open-skydive",730,"Re-pin parakeet:v3 and canary:180m-flash to live revisions"]]},
-{"name":"Kestra","url":"https://github.com/kestra-io/kestra","icon":"kestra-io","blurb":"orchestration platform (Hacktoberfest 2026)","stars":30600,"robotics":false,"prs":[
-["kestra-io/plugin-flink",75,"Close SubmitSql HTTP client and bound connectionTimeout"],
-["kestra-io/plugin-flink",71,"Apply connectionTimeout to SubmitSql HTTP clients"],
-["kestra-io/plugin-airbyte",202,"Render url in CheckStatus before polling"]]},
-{"name":"DocsGPT","url":"https://github.com/arc53/DocsGPT","icon":"arc53","blurb":"open-source RAG assistant","stars":18400,"robotics":false,"prs":[
-["arc53/DocsGPT",2956,"Restore markdown cleanup before text-to-speech"]]},
-{"name":"xonsh","url":"https://github.com/xonsh/xonsh","icon":"xonsh","blurb":"Python-powered shell","stars":9700,"robotics":false,"prs":[
-["xonsh/xonsh",4500,"Don't crash when the current working directory is deleted"]]}],
-"wakatime":{"total":134361,"average":22393,"lifetime":6993079,
-"days":[["2026-12-14",33592],["2026-12-15",23403],["2026-12-16",25448],["2026-12-17",17721],["2026-12-18",18583],["2026-12-19",15614],["2026-12-20",0]]}}
+{
+ "updated": "2026-12-20",
+ "groups": [
+  {
+   "name": "Navigation2",
+   "url": "https://github.com/ros-navigation/navigation2",
+   "icon": "ros-navigation",
+   "blurb": "the ROS 2 Navigation Stack",
+   "stars": 5234,
+   "robotics": true,
+   "prs": [
+    [
+     "ros-navigation/navigation2",
+     6933,
+     "Succeed undock goal when the robot is not docked"
+    ],
+    [
+     "ros-navigation/navigation2",
+     6791,
+     "Stop rotation shim collision simulation at hand-off for CCW rotation"
+    ],
+    [
+     "ros-navigation/navigation2",
+     6730,
+     "Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators"
+    ],
+    [
+     "ros-navigation/navigation2",
+     6729,
+     "Apply BinaryFilter default_state on startup"
+    ],
+    [
+     "ros-navigation/navigation2",
+     6725,
+     "Reject non-positive Theta* terminal_checking_interval"
+    ],
+    [
+     "ros-navigation/navigation2",
+     6724,
+     "Allow negative laser_min_range/laser_max_range in AMCL dynamic parameters"
+    ],
+    [
+     "ros-navigation/navigation2",
+     6723,
+     "Fix RoundRobin returning the last child's SUCCESS when wrap_around is disabled"
+    ]
+   ]
+  },
+  {
+   "name": "slam_toolbox",
+   "url": "https://github.com/SteveMacenski/slam_toolbox",
+   "icon": "SteveMacenski",
+   "blurb": "lifelong 2D SLAM for ROS 2",
+   "stars": 2821,
+   "robotics": true,
+   "prs": [
+    [
+     "SteveMacenski/slam_toolbox",
+     926,
+     "Set result code when rejecting serialize/deserialize requests"
+    ],
+    [
+     "SteveMacenski/slam_toolbox",
+     925,
+     "Allow empty save_map name and reject leading '-'"
+    ]
+   ]
+  },
+  {
+   "name": "ROS drivers & packaging",
+   "url": "https://github.com/ros",
+   "icon": "ros",
+   "blurb": "OAK camera driver & rosdep keys",
+   "stars": 1107,
+   "robotics": true,
+   "prs": [
+    [
+     "luxonis/depthai-ros",
+     667,
+     "Fix IP auto-discovery on Noetic"
+    ],
+    [
+     "ros/rosdistro",
+     41063,
+     "Add json-stream rosdep key"
+    ]
+   ]
+  },
+  {
+   "name": "Spindle",
+   "url": "https://github.com/nightrome/spindle-lidar",
+   "icon": "nightrome",
+   "blurb": "lidar compression codec for autonomous driving",
+   "stars": 26,
+   "robotics": true,
+   "prs": [
+    [
+     "nightrome/spindle-lidar",
+     1,
+     "Fix crash of spindle fit on lidars that store a time per point"
+    ]
+   ]
+  },
+  {
+   "name": "open-skydive",
+   "url": "https://github.com/Anil-matcha/open-skydive",
+   "icon": "Anil-matcha",
+   "blurb": "Open-source voice-and-screen agent",
+   "stars": 4301,
+   "robotics": false,
+   "prs": [
+    [
+     "Anil-matcha/open-skydive",
+     733,
+     "Build the AppImage on ubuntu-24.04, not ubuntu-latest"
+    ],
+    [
+     "Anil-matcha/open-skydive",
+     732,
+     "Do not report an OSError without errno as a busy port"
+    ],
+    [
+     "Anil-matcha/open-skydive",
+     731,
+     "Accept folders only this user's private group can write"
+    ],
+    [
+     "Anil-matcha/open-skydive",
+     730,
+     "Re-pin parakeet:v3 and canary:180m-flash to live revisions"
+    ]
+   ]
+  },
+  {
+   "name": "Kestra",
+   "url": "https://github.com/kestra-io/kestra",
+   "icon": "kestra-io",
+   "blurb": "orchestration platform (Hacktoberfest 2026)",
+   "stars": 30554,
+   "robotics": false,
+   "prs": [
+    [
+     "kestra-io/plugin-flink",
+     75,
+     "Close SubmitSql HTTP client and bound connectionTimeout"
+    ],
+    [
+     "kestra-io/plugin-flink",
+     71,
+     "Apply connectionTimeout to SubmitSql HTTP clients"
+    ],
+    [
+     "kestra-io/plugin-airbyte",
+     202,
+     "Render url in CheckStatus before polling"
+    ]
+   ]
+  },
+  {
+   "name": "DocsGPT",
+   "url": "https://github.com/arc53/DocsGPT",
+   "icon": "arc53",
+   "blurb": "open-source RAG assistant",
+   "stars": 18421,
+   "robotics": false,
+   "prs": [
+    [
+     "arc53/DocsGPT",
+     2956,
+     "Restore markdown cleanup before text-to-speech"
+    ]
+   ]
+  },
+  {
+   "name": "xonsh",
+   "url": "https://github.com/xonsh/xonsh",
+   "icon": "xonsh",
+   "blurb": "Python-powered shell",
+   "stars": 9725,
+   "robotics": false,
+   "prs": [
+    [
+     "xonsh/xonsh",
+     4500,
+     "Don't crash when the current working directory is deleted"
+    ]
+   ]
+  }
+ ],
+ "wakatime": {
+  "total": 134364,
+  "average": 22394,
+  "lifetime": 6993080,
+  "days": [
+   [
+    "2026-12-14",
+    33592
+   ],
+   [
+    "2026-12-15",
+    23404
+   ],
+   [
+    "2026-12-16",
+    25449
+   ],
+   [
+    "2026-12-17",
+    17722
+   ],
+   [
+    "2026-12-18",
+    18583
+   ],
+   [
+    "2026-12-19",
+    15614
+   ],
+   [
+    "2026-12-20",
+    0
+   ]
+  ]
+ }
+}
