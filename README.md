@@ -94,6 +94,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 ### Currently reading
 
 <!-- GOODREADS-LIST:START -->
+- [Decoding Robots: How to Build and Launch Robots in the Real World](https://www.goodreads.com/review/show/9196097111) by Prathamesh Khedekar
 - [రుద్రనేత్ర [Rudranetra]](https://www.goodreads.com/review/show/9196002603) by Yandamoori Veerendranath
 <!-- GOODREADS-LIST:END -->
 
