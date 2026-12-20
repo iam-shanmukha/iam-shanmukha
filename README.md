@@ -34,16 +34,16 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#926](https://github.com/SteveMacenski/slam_toolbox/pull/926) Set result code when rejecting serialize/deserialize requests
 - [#925](https://github.com/SteveMacenski/slam_toolbox/pull/925) Allow empty save_map name and reject leading '-'
 
-<img src="https://github.com/nightrome.png?size=40" width="20" height="20" align="top" /> **[Spindle](https://github.com/nightrome/spindle-lidar)** · lidar compression codec for autonomous driving · ⭐ 26 · 1 merged
-
-- [#1](https://github.com/nightrome/spindle-lidar/pull/1) Fix crash of spindle fit on lidars that store a time per point
-
 <img src="https://github.com/ros.png?size=40" width="20" height="20" align="top" /> **[ROS drivers & packaging](https://github.com/ros)** · OAK camera driver & rosdep keys · ⭐ 1.1k · 2 merged
 
 - [#667](https://github.com/luxonis/depthai-ros/pull/667) Fix IP auto-discovery on Noetic
 - [#41063](https://github.com/ros/rosdistro/pull/41063) Add json-stream rosdep key
 
-<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Anil-matcha/open-skydive · ⭐ 4.3k · 4 merged
+<img src="https://github.com/nightrome.png?size=40" width="20" height="20" align="top" /> **[Spindle](https://github.com/nightrome/spindle-lidar)** · lidar compression codec for autonomous driving · ⭐ 26 · 1 merged
+
+- [#1](https://github.com/nightrome/spindle-lidar/pull/1) Fix crash of spindle fit on lidars that store a time per point
+
+<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Open-source voice-and-screen agent · ⭐ 4.3k · 4 merged
 
 - [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
 - [#732](https://github.com/Anil-matcha/open-skydive/pull/732) Do not report an OSError without errno as a busy port
