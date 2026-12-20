@@ -2,6 +2,11 @@
   "login": "iam-shanmukha",
   "auto_include_min_stars": 1000,
   "max_bringup_prs": 7,
+  "wakatime": {
+    "user_id": "d99e99d2-68be-42e0-bc5a-ac2324d7cd15",
+    "share_url": "https://wakatime.com/share/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15/d840426b-54cb-494c-9853-80cd961e99b1.json",
+    "profile_url": "https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"
+  },
   "groups": [
     {
       "label": "navigation2",
