@@ -12,7 +12,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 
 [![wakatime](https://wakatime.com/badge/user/d99e99d2-68be-42e0-bc5a-ac2324d7cd15.svg)](https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15)
 
-[LinkedIn](https://www.linkedin.com/in/shanmukhavishnu/) · [Twitter](https://twitter.com/iam_shanmukha) · [Blog](https://www.shanmukhavishnu.in) · [Instagram](https://www.instagram.com/shanmukhavishnu/) · [Reddit](https://www.reddit.com/user/iam_shanmukha)
+[LinkedIn](https://www.linkedin.com/in/shanmukhavishnu/) · [Twitter](https://twitter.com/iam_shanmukha) · [Instagram](https://www.instagram.com/shanmukhavishnu/) · [Reddit](https://www.reddit.com/user/iam_shanmukha)
 
 <br clear="left" />
 
@@ -80,7 +80,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 ### Publications
 
 - [Gleaming of Lights by Pedaling using Arduino](https://link.springer.com/chapter/10.1007/978-981-15-9853-1_30) (Springer)
-- [Cybernation of Home Appliances using Raspberry Pi](https://www.ieindia.org/webui/ajax/Downloads/WebUI_PDF/IEC/IEC_35.pdf?v20210205.1) (IEI)
+- Cybernation of Home Appliances using Raspberry Pi (IEI)
 - [QR code based digital assistant for seminar halls using Tinker Board and Node-Red](https://link.springer.com/book/10.1007%2F978-981-16-2109-3) (Springer)
 
 ### Projects
