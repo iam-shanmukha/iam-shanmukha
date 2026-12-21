@@ -11,7 +11,7 @@
 Electrical engineer by education, open-source contributor by night. I like sensors, embedded hardware and robots that find their own way, and I spend my evenings fixing bugs upstream in the stacks I use every day.
 
 <!-- WAKATIME:START -->
-<a href="https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg"><img src="assets/wakatime-light.svg" alt="37 hrs 19 mins of coding in the last 7 days · 6 hrs 13 mins a day · 1,942 hrs 31 mins lifetime (WakaTime)" width="470" /></picture></a>
+<a href="https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg"><img src="assets/wakatime-light.svg" alt="37 hrs 19 mins of coding in the last 7 days · 6 hrs 13 mins a day · 1,943 hrs 34 mins lifetime (WakaTime)" width="470" /></picture></a>
 <!-- WAKATIME:END -->
 
 **[Portfolio](https://iam-shanmukha.github.io)** · [LinkedIn](https://www.linkedin.com/in/shanmukhavishnu/) · [Twitter](https://twitter.com/iam_shanmukha) · [Instagram](https://www.instagram.com/shanmukhavishnu/) · [Reddit](https://www.reddit.com/user/iam_shanmukha)
@@ -41,16 +41,19 @@ Electrical engineer by education, open-source contributor by night. I like senso
 - [#667](https://github.com/luxonis/depthai-ros/pull/667) Fix IP auto-discovery on Noetic
 - [#41063](https://github.com/ros/rosdistro/pull/41063) Add json-stream rosdep key
 
-<img src="https://github.com/nightrome.png?size=40" width="20" height="20" align="top" /> **[Spindle](https://github.com/nightrome/spindle-lidar)** · lidar compression codec for autonomous driving · ⭐ 26 · 1 merged
+<img src="https://github.com/nightrome.png?size=40" width="20" height="20" align="top" /> **[Spindle](https://github.com/nightrome/spindle-lidar)** · lidar compression codec for autonomous driving · ⭐ 27 · 1 merged
 
 - [#1](https://github.com/nightrome/spindle-lidar/pull/1) Fix crash of spindle fit on lidars that store a time per point
 
-<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Open-source voice-and-screen agent · ⭐ 4.3k · 4 merged
+<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Open-source voice-and-screen agent · ⭐ 4.5k · 4 merged + 3 in review
 
 - [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
 - [#732](https://github.com/Anil-matcha/open-skydive/pull/732) Do not report an OSError without errno as a busy port
 - [#731](https://github.com/Anil-matcha/open-skydive/pull/731) Accept folders only this user's private group can write
 - [#730](https://github.com/Anil-matcha/open-skydive/pull/730) Re-pin parakeet:v3 and canary:180m-flash to live revisions
+- [#740](https://github.com/Anil-matcha/open-skydive/pull/740) Draw Guide's circles, arrows, highlights and pointer on X11 *(in review)*
+- [#739](https://github.com/Anil-matcha/open-skydive/pull/739) Drive mode with per-run consent, and ask before risky steps *(in review)*
+- [#738](https://github.com/Anil-matcha/open-skydive/pull/738) Accept the brain's key aliases (del, pgup, bksp, ...) *(in review)*
 
 <img src="https://github.com/kestra-io.png?size=40" width="20" height="20" align="top" /> **[Kestra](https://github.com/kestra-io/kestra)** · orchestration platform (Hacktoberfest 2026) · ⭐ 30.6k · 3 merged
 

@@ -7,7 +7,7 @@
 <line x1="110" y1="40" x2="110" y2="74" stroke="#3d444d"/>
 <text class="v" x="122" y="54">6h 13m</text><text class="l" x="122" y="72">daily average</text>
 <line x1="214" y1="40" x2="214" y2="74" stroke="#3d444d"/>
-<text class="v" x="226" y="54">1,942h</text><text class="l" x="226" y="72">lifetime</text>
+<text class="v" x="226" y="54">1,943h</text><text class="l" x="226" y="72">lifetime</text>
 <rect x="328" y="32" width="10" height="30" rx="2" fill="#3fb950"><title>2026-12-14: 9 hrs 19 mins</title><animate attributeName="height" dur="0.85s" fill="freeze" keyTimes="0;0.176;1" values="0;0;30"/><animate attributeName="y" dur="0.85s" fill="freeze" keyTimes="0;0.176;1" values="62;62;32"/></rect>
 <text class="d" x="333" y="76" text-anchor="middle">M</text>
 <rect x="347" y="41" width="10" height="21" rx="2" fill="#3fb950"><title>2026-12-15: 6 hrs 30 mins</title><animate attributeName="height" dur="0.92s" fill="freeze" keyTimes="0;0.239;1" values="0;0;21"/><animate attributeName="y" dur="0.92s" fill="freeze" keyTimes="0;0.239;1" values="62;62;41"/></rect>
