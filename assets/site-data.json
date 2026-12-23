@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "groups": [
   {
    "name": "Navigation2",
    "url": "https://github.com/ros-navigation/navigation2",
    "icon": "ros-navigation",
    "blurb": "the ROS 2 Navigation Stack",
-   "stars": 5247,
+   "stars": 5249,
    "robotics": true,
    "prs": [
     [
@@ -51,7 +51,7 @@
    "url": "https://github.com/SteveMacenski/slam_toolbox",
    "icon": "SteveMacenski",
    "blurb": "lifelong 2D SLAM for ROS 2",
-   "stars": 2825,
+   "stars": 2827,
    "robotics": true,
    "prs": [
     [
@@ -106,7 +106,7 @@
    "url": "https://github.com/Anil-matcha/open-skydive",
    "icon": "Anil-matcha",
    "blurb": "Open-source voice-and-screen agent",
-   "stars": 4646,
+   "stars": 4728,
    "robotics": false,
    "prs": [
     [
@@ -136,7 +136,7 @@
    "url": "https://github.com/kestra-io/kestra",
    "icon": "kestra-io",
    "blurb": "orchestration platform (Hacktoberfest 2026)",
-   "stars": 30559,
+   "stars": 30563,
    "robotics": false,
    "prs": [
     [
@@ -161,7 +161,7 @@
    "url": "https://github.com/arc53/DocsGPT",
    "icon": "arc53",
    "blurb": "open-source RAG assistant",
-   "stars": 18430,
+   "stars": 18431,
    "robotics": false,
    "prs": [
     [
@@ -176,7 +176,7 @@
    "url": "https://github.com/xonsh/xonsh",
    "icon": "xonsh",
    "blurb": "Python-powered shell",
-   "stars": 9729,
+   "stars": 9730,
    "robotics": false,
    "prs": [
     [
@@ -188,14 +188,10 @@
   }
  ],
  "wakatime": {
-  "total": 117978,
-  "average": 16854,
-  "lifetime": 7015531,
+  "total": 112563,
+  "average": 16080,
+  "lifetime": 7033376,
   "days": [
-   [
-    "2026-12-15",
-    23404
-   ],
    [
     "2026-12-16",
     25449
@@ -218,7 +214,11 @@
    ],
    [
     "2026-12-21",
-    13312
+    18672
+   ],
+   [
+    "2026-12-22",
+    12628
    ]
   ]
  }

@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="84" viewBox="0 0 470 84" role="img" aria-label="32 hrs 46 mins of coding in the last 7 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="84" viewBox="0 0 470 84" role="img" aria-label="31 hrs 16 mins of coding in the last 7 days">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}.v{font-size:18px;font-weight:600;fill:#f0f6fc}.l{font-size:11.5px;fill:#9198a1}.h{font-size:12px;font-weight:600;fill:#9198a1}.d{font-size:10px;fill:#9198a1}</style>
 <rect x=".5" y=".5" width="469" height="83" rx="6" fill="none" stroke="#3d444d"/>
 <text class="h" x="18" y="24">Coding activity</text>
 <text class="h" x="452" y="24" text-anchor="end" style="font-weight:400">WakaTime</text>
-<text class="v" x="18" y="54">32h 46m</text><text class="l" x="18" y="72">last 7 days</text>
+<text class="v" x="18" y="54">31h 16m</text><text class="l" x="18" y="72">last 7 days</text>
 <line x1="110" y1="40" x2="110" y2="74" stroke="#3d444d"/>
-<text class="v" x="122" y="54">4h 40m</text><text class="l" x="122" y="72">daily average</text>
+<text class="v" x="122" y="54">4h 28m</text><text class="l" x="122" y="72">daily average</text>
 <line x1="214" y1="40" x2="214" y2="74" stroke="#3d444d"/>
-<text class="v" x="226" y="54">1,948h</text><text class="l" x="226" y="72">lifetime</text>
-<rect x="328" y="34" width="10" height="28" rx="2" fill="#3fb950"><title>2026-12-15: 6 hrs 30 mins</title><animate attributeName="height" dur="0.85s" fill="freeze" keyTimes="0;0.176;1" values="0;0;28"/><animate attributeName="y" dur="0.85s" fill="freeze" keyTimes="0;0.176;1" values="62;62;34"/></rect>
-<text class="d" x="333" y="76" text-anchor="middle">T</text>
-<rect x="347" y="32" width="10" height="30" rx="2" fill="#3fb950"><title>2026-12-16: 7 hrs 4 mins</title><animate attributeName="height" dur="0.92s" fill="freeze" keyTimes="0;0.239;1" values="0;0;30"/><animate attributeName="y" dur="0.92s" fill="freeze" keyTimes="0;0.239;1" values="62;62;32"/></rect>
-<text class="d" x="352" y="76" text-anchor="middle">W</text>
-<rect x="366" y="41" width="10" height="21" rx="2" fill="#3fb950"><title>2026-12-17: 4 hrs 55 mins</title><animate attributeName="height" dur="0.99s" fill="freeze" keyTimes="0;0.293;1" values="0;0;21"/><animate attributeName="y" dur="0.99s" fill="freeze" keyTimes="0;0.293;1" values="62;62;41"/></rect>
-<text class="d" x="371" y="76" text-anchor="middle">T</text>
-<rect x="385" y="40" width="10" height="22" rx="2" fill="#3fb950"><title>2026-12-18: 5 hrs 9 mins</title><animate attributeName="height" dur="1.06s" fill="freeze" keyTimes="0;0.340;1" values="0;0;22"/><animate attributeName="y" dur="1.06s" fill="freeze" keyTimes="0;0.340;1" values="62;62;40"/></rect>
-<text class="d" x="390" y="76" text-anchor="middle">F</text>
-<rect x="404" y="43" width="10" height="19" rx="2" fill="#3fb950"><title>2026-12-19: 4 hrs 22 mins</title><animate attributeName="height" dur="1.13s" fill="freeze" keyTimes="0;0.381;1" values="0;0;19"/><animate attributeName="y" dur="1.13s" fill="freeze" keyTimes="0;0.381;1" values="62;62;43"/></rect>
+<text class="v" x="226" y="54">1,953h</text><text class="l" x="226" y="72">lifetime</text>
+<rect x="328" y="32" width="10" height="30" rx="2" fill="#3fb950"><title>2026-12-16: 7 hrs 4 mins</title><animate attributeName="height" dur="0.85s" fill="freeze" keyTimes="0;0.176;1" values="0;0;30"/><animate attributeName="y" dur="0.85s" fill="freeze" keyTimes="0;0.176;1" values="62;62;32"/></rect>
+<text class="d" x="333" y="76" text-anchor="middle">W</text>
+<rect x="347" y="41" width="10" height="21" rx="2" fill="#3fb950"><title>2026-12-17: 4 hrs 55 mins</title><animate attributeName="height" dur="0.92s" fill="freeze" keyTimes="0;0.239;1" values="0;0;21"/><animate attributeName="y" dur="0.92s" fill="freeze" keyTimes="0;0.239;1" values="62;62;41"/></rect>
+<text class="d" x="352" y="76" text-anchor="middle">T</text>
+<rect x="366" y="40" width="10" height="22" rx="2" fill="#3fb950"><title>2026-12-18: 5 hrs 9 mins</title><animate attributeName="height" dur="0.99s" fill="freeze" keyTimes="0;0.293;1" values="0;0;22"/><animate attributeName="y" dur="0.99s" fill="freeze" keyTimes="0;0.293;1" values="62;62;40"/></rect>
+<text class="d" x="371" y="76" text-anchor="middle">F</text>
+<rect x="385" y="43" width="10" height="19" rx="2" fill="#3fb950"><title>2026-12-19: 4 hrs 22 mins</title><animate attributeName="height" dur="1.06s" fill="freeze" keyTimes="0;0.340;1" values="0;0;19"/><animate attributeName="y" dur="1.06s" fill="freeze" keyTimes="0;0.340;1" values="62;62;43"/></rect>
+<text class="d" x="390" y="76" text-anchor="middle">S</text>
+<rect x="404" y="58" width="10" height="4" rx="2" fill="#3fb950"><title>2026-12-20: 1 hr 3 mins</title><animate attributeName="height" dur="1.13s" fill="freeze" keyTimes="0;0.381;1" values="0;0;4"/><animate attributeName="y" dur="1.13s" fill="freeze" keyTimes="0;0.381;1" values="62;62;58"/></rect>
 <text class="d" x="409" y="76" text-anchor="middle">S</text>
-<rect x="423" y="58" width="10" height="4" rx="2" fill="#3fb950"><title>2026-12-20: 1 hr 3 mins</title><animate attributeName="height" dur="1.20s" fill="freeze" keyTimes="0;0.417;1" values="0;0;4"/><animate attributeName="y" dur="1.20s" fill="freeze" keyTimes="0;0.417;1" values="62;62;58"/></rect>
-<text class="d" x="428" y="76" text-anchor="middle">S</text>
-<rect x="442" y="46" width="10" height="16" rx="2" fill="#3fb950"><title>2026-12-21: 3 hrs 41 mins</title><animate attributeName="height" dur="1.27s" fill="freeze" keyTimes="0;0.449;1" values="0;0;16"/><animate attributeName="y" dur="1.27s" fill="freeze" keyTimes="0;0.449;1" values="62;62;46"/></rect>
-<text class="d" x="447" y="76" text-anchor="middle">M</text>
+<rect x="423" y="40" width="10" height="22" rx="2" fill="#3fb950"><title>2026-12-21: 5 hrs 11 mins</title><animate attributeName="height" dur="1.20s" fill="freeze" keyTimes="0;0.417;1" values="0;0;22"/><animate attributeName="y" dur="1.20s" fill="freeze" keyTimes="0;0.417;1" values="62;62;40"/></rect>
+<text class="d" x="428" y="76" text-anchor="middle">M</text>
+<rect x="442" y="47" width="10" height="15" rx="2" fill="#3fb950"><title>2026-12-22: 3 hrs 30 mins</title><animate attributeName="height" dur="1.27s" fill="freeze" keyTimes="0;0.449;1" values="0;0;15"/><animate attributeName="y" dur="1.27s" fill="freeze" keyTimes="0;0.449;1" values="62;62;47"/></rect>
+<text class="d" x="447" y="76" text-anchor="middle">T</text>
 </svg>
