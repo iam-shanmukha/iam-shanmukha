@@ -30,7 +30,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
      (some renderers only repaint an animated clip once something else moves) -->
 <text class="s" x="0" y="17"><tspan class="b">Robotics Engineer</tspan> · ROS 2 · Nav2 · autonomous vehicles
   <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1887" values="1;0"/></text>
-<text class="s" x="0" y="17" opacity="0"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS
+<text class="s" x="0" y="17" opacity="0"><tspan class="b">22 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS
   <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.6887" values="0;1;0"/></text>
 
 <!-- during a pass: plain text ahead of the robot... -->
@@ -38,7 +38,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
   <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1887;0.5;0.6887" values="0;1;0;1"/>
   <text class="s" x="0" y="17"><tspan class="b">Robotics Engineer</tspan> · ROS 2 · Nav2 · autonomous vehicles
     <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3443;0.8443" values="1;0;1"/></text>
-  <text class="s" x="0" y="17" opacity="0"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS
+  <text class="s" x="0" y="17" opacity="0"><tspan class="b">22 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS
     <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3443;0.8443" values="0;1;0"/></text>
 </g>
 
@@ -53,8 +53,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
   </g>
   <g opacity="0">
     <animate attributeName="opacity" dur="42.4s" repeatCount="indefinite" keyTimes="0;0.3302;0.3585;0.8302;0.8585;1" values="0;0;1;1;0;0"/>
-    <text class="g" x="0" y="17"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS</text>
-    <text class="c" x="0" y="17"><tspan class="b">21 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS</text>
+    <text class="g" x="0" y="17"><tspan class="b">22 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS</text>
+    <text class="c" x="0" y="17"><tspan class="b">22 upstream PRs merged</tspan> · Nav2 · SLAM · LiDAR · ROS</text>
   </g>
 </g>
 

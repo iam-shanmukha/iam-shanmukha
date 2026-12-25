@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "groups": [
   {
    "name": "Navigation2",
    "url": "https://github.com/ros-navigation/navigation2",
    "icon": "ros-navigation",
    "blurb": "the ROS 2 Navigation Stack",
-   "stars": 5252,
+   "stars": 5254,
    "robotics": true,
    "prs": [
     [
@@ -51,7 +51,7 @@
    "url": "https://github.com/SteveMacenski/slam_toolbox",
    "icon": "SteveMacenski",
    "blurb": "lifelong 2D SLAM for ROS 2",
-   "stars": 2827,
+   "stars": 2830,
    "robotics": true,
    "prs": [
     [
@@ -91,7 +91,7 @@
    "url": "https://github.com/nightrome/spindle-lidar",
    "icon": "nightrome",
    "blurb": "lidar compression codec for autonomous driving",
-   "stars": 27,
+   "stars": 28,
    "robotics": true,
    "prs": [
     [
@@ -106,9 +106,14 @@
    "url": "https://github.com/Anil-matcha/open-skydive",
    "icon": "Anil-matcha",
    "blurb": "Open-source voice-and-screen agent",
-   "stars": 4810,
+   "stars": 4865,
    "robotics": false,
    "prs": [
+    [
+     "Anil-matcha/open-skydive",
+     738,
+     "Accept the brain's key aliases (del, pgup, bksp, ...)"
+    ],
     [
      "Anil-matcha/open-skydive",
      733,
@@ -136,7 +141,7 @@
    "url": "https://github.com/kestra-io/kestra",
    "icon": "kestra-io",
    "blurb": "orchestration platform (Hacktoberfest 2026)",
-   "stars": 30587,
+   "stars": 30601,
    "robotics": false,
    "prs": [
     [
@@ -161,7 +166,7 @@
    "url": "https://github.com/arc53/DocsGPT",
    "icon": "arc53",
    "blurb": "open-source RAG assistant",
-   "stars": 18428,
+   "stars": 18429,
    "robotics": false,
    "prs": [
     [
@@ -176,7 +181,7 @@
    "url": "https://github.com/xonsh/xonsh",
    "icon": "xonsh",
    "blurb": "Python-powered shell",
-   "stars": 9727,
+   "stars": 9725,
    "robotics": false,
    "prs": [
     [
@@ -188,14 +193,10 @@
   }
  ],
  "wakatime": {
-  "total": 92331,
-  "average": 15388,
+  "total": 74609,
+  "average": 14922,
   "lifetime": 7033376,
   "days": [
-   [
-    "2026-12-17",
-    17722
-   ],
    [
     "2026-12-18",
     18583
@@ -218,6 +219,10 @@
    ],
    [
     "2026-12-23",
+    0
+   ],
+   [
+    "2026-12-24",
     0
    ]
   ]
