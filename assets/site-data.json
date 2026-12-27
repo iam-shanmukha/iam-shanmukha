@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "groups": [
   {
    "name": "Navigation2",
    "url": "https://github.com/ros-navigation/navigation2",
    "icon": "ros-navigation",
    "blurb": "the ROS 2 Navigation Stack",
-   "stars": 5264,
+   "stars": 5266,
    "robotics": true,
    "prs": [
     [
@@ -106,7 +106,7 @@
    "url": "https://github.com/Anil-matcha/open-skydive",
    "icon": "Anil-matcha",
    "blurb": "Open-source voice-and-screen agent",
-   "stars": 4906,
+   "stars": 4947,
    "robotics": false,
    "prs": [
     [
@@ -141,7 +141,7 @@
    "url": "https://github.com/kestra-io/kestra",
    "icon": "kestra-io",
    "blurb": "orchestration platform (Hacktoberfest 2026)",
-   "stars": 30611,
+   "stars": 30617,
    "robotics": false,
    "prs": [
     [
@@ -181,7 +181,7 @@
    "url": "https://github.com/xonsh/xonsh",
    "icon": "xonsh",
    "blurb": "Python-powered shell",
-   "stars": 9725,
+   "stars": 9727,
    "robotics": false,
    "prs": [
     [
@@ -193,14 +193,10 @@
   }
  ],
  "wakatime": {
-  "total": 56026,
-  "average": 14006,
+  "total": 40304,
+  "average": 13435,
   "lifetime": 7033376,
   "days": [
-   [
-    "2026-12-19",
-    15722
-   ],
    [
     "2026-12-20",
     3787
@@ -223,6 +219,10 @@
    ],
    [
     "2026-12-25",
+    0
+   ],
+   [
+    "2026-12-26",
     0
    ]
   ]
