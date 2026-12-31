@@ -11,7 +11,7 @@
 Electrical engineer by education, open-source contributor by night. I like sensors, embedded hardware and robots that find their own way, and I spend my evenings fixing bugs upstream in the stacks I use every day.
 
 <!-- WAKATIME:START -->
-<a href="https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg"><img src="assets/wakatime-light.svg" alt="13 hrs 40 mins of coding in the last 7 days · 4 hrs 33 mins a day · 1,969 hrs 34 mins lifetime (WakaTime)" width="470" /></picture></a>
+<a href="https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg"><img src="assets/wakatime-light.svg" alt="20 hrs 30 mins of coding in the last 7 days · 5 hrs 7 mins a day · 1,975 hrs 25 mins lifetime (WakaTime)" width="470" /></picture></a>
 <!-- WAKATIME:END -->
 
 **[Portfolio](https://iam-shanmukha.github.io)** · [LinkedIn](https://www.linkedin.com/in/shanmukhavishnu/) · [Twitter](https://twitter.com/iam_shanmukha) · [Instagram](https://www.instagram.com/shanmukhavishnu/) · [Reddit](https://www.reddit.com/user/iam_shanmukha)
@@ -45,7 +45,7 @@ Electrical engineer by education, open-source contributor by night. I like senso
 
 - [#1](https://github.com/nightrome/spindle-lidar/pull/1) Fix crash of spindle fit on lidars that store a time per point
 
-<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Open-source voice-and-screen agent · ⭐ 5.0k · 5 merged + 2 in review
+<img src="https://github.com/Anil-matcha.png?size=40" width="20" height="20" align="top" /> **[open-skydive](https://github.com/Anil-matcha/open-skydive)** · Open-source voice-and-screen agent · ⭐ 5.1k · 5 merged + 2 in review
 
 - [#738](https://github.com/Anil-matcha/open-skydive/pull/738) Accept the brain's key aliases (del, pgup, bksp, ...)
 - [#733](https://github.com/Anil-matcha/open-skydive/pull/733) Build the AppImage on ubuntu-24.04, not ubuntu-latest
