@@ -11,7 +11,7 @@
 Electrical engineer by education, open-source contributor by night. I like sensors, embedded hardware and robots that find their own way, and I spend my evenings fixing bugs upstream in the stacks I use every day.
 
 <!-- WAKATIME:START -->
-<a href="https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg"><img src="assets/wakatime-light.svg" alt="26 hrs 5 mins of coding in the last 7 days · 5 hrs 13 mins a day · 1,980 hrs 3 mins lifetime (WakaTime)" width="470" /></picture></a>
+<a href="https://wakatime.com/@d99e99d2-68be-42e0-bc5a-ac2324d7cd15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg"><img src="assets/wakatime-light.svg" alt="26 hrs 21 mins of coding in the last 7 days · 5 hrs 16 mins a day · 1,980 hrs 3 mins lifetime (WakaTime)" width="470" /></picture></a>
 <!-- WAKATIME:END -->
 
 **[Portfolio](https://iam-shanmukha.github.io)** · [LinkedIn](https://www.linkedin.com/in/shanmukhavishnu/) · [Twitter](https://twitter.com/iam_shanmukha) · [Instagram](https://www.instagram.com/shanmukhavishnu/) · [Reddit](https://www.reddit.com/user/iam_shanmukha)
